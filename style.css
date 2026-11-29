@@ -1090,3 +1090,7 @@ main [style*="sticky"],main .stack,main .stack-lg{position:static}
 .founder img{height:auto;max-height:520px}
 @media (max-width:760px){.founder{grid-template-columns:1fr}.founder img{max-width:100%;max-height:440px;aspect-ratio:4/5;object-position:50% 20%}#arda{padding-top:2.5rem}}
 .section--tight-top{padding-top:clamp(1.5rem,3vw,2.5rem)}
+/* Over ons-uitklapmenu (zoals Photostudio62) */
+.dd-panel--over{width:min(300px,92vw);grid-template-columns:1fr;left:auto;right:0;transform:none}
+.dd-panel--over a[aria-current]{background:var(--surface-2)}
+.dd--cur>button{color:var(--accent)}
