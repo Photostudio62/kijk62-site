@@ -243,6 +243,20 @@
   }
 
   /* ---------- schuifvergelijking: slepen met vinger of muis, pijltjestoetsen ---------- */
+  // websites door KIJK62: tabbladen + "volgende website"
+  $$('[data-projects]').forEach(function(root){
+    var tabs=$$('.proj-tabs [role=tab]',root), panes=$$('[data-proj]',root);
+    function show(key,focus){
+      tabs.forEach(function(t){var on=t.id==='pt-'+key;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;if(on&&focus)t.focus();});
+      panes.forEach(function(p){p.hidden=p.getAttribute('data-proj')!==key;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){show(t.id.slice(3));});
+      t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];show(n.id.slice(3),true);});
+    });
+    $$('[data-proj-next]',root).forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-proj-next'));var r=root.getBoundingClientRect();if(r.top<0)root.scrollIntoView({behavior:'smooth',block:'start'});});});
+    var h=(location.hash||'').slice(1);if(h&&$('[data-proj="'+h+'"]',root))show(h);
+  });
   $$('[data-cmp]').forEach(function(box){
     var r=$('.cmp-range',box),touched=false,drag=false,pos=50;
     var set=function(v){pos=Math.max(0,Math.min(100,v));box.style.setProperty('--pos',pos.toFixed(1)+'%');r.value=Math.round(pos)};

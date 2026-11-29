@@ -1048,3 +1048,19 @@ main [style*="sticky"],main .stack,main .stack-lg{position:static}
 .portal-btn svg{flex:none;color:var(--accent)}
 @media (max-width:1500px){.portal-btn span{display:none}.portal-btn{padding:0;width:44px;justify-content:center}}
 @media (max-width:1300px){.portal-btn{width:48px;min-height:48px}}
+
+/* websites door KIJK62: wisselen tussen projecten */
+.proj-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.proj-label{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--flash);margin:0;font-weight:600}
+.proj-tabs{display:flex;gap:4px;padding:4px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);overflow-x:auto;max-width:100%;scrollbar-width:none}
+.proj-tabs::-webkit-scrollbar{display:none}
+.proj-tabs button{border:0;background:none;color:rgba(255,255,255,.75);font:600 .92rem/1 var(--ff-body,inherit);padding:.7rem 1rem;border-radius:10px;white-space:nowrap;cursor:pointer;min-height:44px}
+.proj-tabs button[aria-selected="true"]{background:var(--flash);color:var(--deep,#2B251E)}
+.proj-tabs button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.proj-side{display:grid;gap:1.2rem}
+.proj-next{justify-self:start;border:1px solid rgba(255,255,255,.3);background:none;color:#fff;font-weight:600;padding:.75rem 1.1rem;border-radius:12px;cursor:pointer;min-height:44px}
+.proj-next:hover{background:rgba(255,255,255,.08);border-color:var(--flash)}
+.proj[hidden]{display:none}
+.proj{animation:projIn .35s ease}
+@keyframes projIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.proj{animation:none}}
