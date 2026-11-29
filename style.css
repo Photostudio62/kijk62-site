@@ -1068,3 +1068,20 @@ main [style*="sticky"],main .stack,main .stack-lg{position:static}
 .proj-acts{display:flex;flex-direction:column;align-items:stretch;gap:.6rem;flex:none}
 .proj-acts .proj-next,.proj-acts .btn{justify-self:auto;text-align:center;justify-content:center}
 @media (max-width:720px){.proj-acts{width:100%}}
+
+/* bouwblokjes met echte uitsneden (Fane) */
+.bb--img{background-size:cover;background-repeat:no-repeat;border-style:solid;border-color:var(--line);position:relative;overflow:hidden}
+.bb--img span{background:rgba(255,255,255,.94);color:var(--ink);padding:2px 6px;border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.bb-hdr.bb--img{background-position:left center;min-height:34px}
+.bb-hdr.bb--img span{display:none}
+.bb-hero.bb--img{background-position:left top;min-height:118px}
+.bb-hero.bb--img span{font:700 .78rem/1.15 var(--ff-display)}
+.bb-cards.bb--img{background-position:left center}
+.bb-photo.bb--img{background-position:center 40%}
+.bb-faq.bb--img{background-position:left center}
+.bb-faq.bb--img{background-color:#EEF5FD;background-size:auto 64%;background-position:right .5rem center}
+.bb-hero.bb--img{background-size:cover;background-position:left 30%}
+@media (max-width:560px){.bb-faq.bb--img{background-size:auto 50%;align-items:flex-start}}
+.bb-hero.bb--img{background-color:#EEF4FC;background-size:contain;background-position:left .4rem center;min-height:124px;align-items:flex-end;justify-content:flex-end}
+.bb-faq.bb--img{min-height:64px;align-items:flex-start;background-size:auto 44%;background-position:right .5rem bottom .45rem}
+@media (max-width:560px){.bb-faq.bb--img{background-size:auto 40%}}
