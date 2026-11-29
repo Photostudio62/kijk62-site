@@ -1058,9 +1058,10 @@ main [style*="sticky"],main .stack,main .stack-lg{position:static}
 .proj-tabs button[aria-selected="true"]{background:var(--flash);color:var(--deep,#2B251E)}
 .proj-tabs button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .proj-side{display:grid;gap:1.2rem}
-.proj-next{justify-self:start;border:1px solid rgba(255,255,255,.3);background:none;color:#fff;font-weight:600;padding:.75rem 1.1rem;border-radius:12px;cursor:pointer;min-height:44px}
+.proj-next{justify-self:start;border:1px solid var(--flash);background:none;color:#fff;font-weight:600;padding:.75rem 1.1rem;border-radius:12px;cursor:pointer;min-height:44px}
 .proj-next:hover{background:rgba(255,255,255,.08);border-color:var(--flash)}
 .proj[hidden]{display:none}
 .proj{animation:projIn .35s ease}
 @keyframes projIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.proj{animation:none}}
+.proj h2:focus{outline:none}
