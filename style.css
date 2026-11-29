@@ -1065,3 +1065,6 @@ main [style*="sticky"],main .stack,main .stack-lg{position:static}
 @keyframes projIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.proj{animation:none}}
 .proj h2:focus{outline:none}
+.proj-acts{display:flex;flex-direction:column;align-items:stretch;gap:.6rem;flex:none}
+.proj-acts .proj-next,.proj-acts .btn{justify-self:auto;text-align:center;justify-content:center}
+@media (max-width:720px){.proj-acts{width:100%}}
